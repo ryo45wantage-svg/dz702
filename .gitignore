@@ -1,0 +1,13 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# VS Code
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# OS
+.DS_Store
+Thumbs.db
